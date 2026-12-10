@@ -56,7 +56,7 @@ const SHOWCASE_FEATURES = {
       "Tracks per-question time spent for post-test insights"
     ],
     previewTitle: "Exam Timer Controls",
-    previewStats: ["10:00 MM:SS", "Pause / Resume", "Privacy Blur", "Auto-Submit"]
+    previewStats: ["Pause / Resume", "Privacy Blur", "Auto-Submit"]
   },
   leaderboard: {
     badge: "Live Analytics",

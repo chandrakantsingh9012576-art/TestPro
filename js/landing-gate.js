@@ -39,11 +39,11 @@ const SHOWCASE_FEATURES = {
       "Take verified SSC & Railway mock tests over a live connection with real-time test delivery, instant result syncing, and seamless progress persistence across devices.",
     highlights: [
       "Live connectivity verification before starting or submitting any test",
-      "Real-time score, rank, and bookmark sync to your account",
-      "Automatic local backup with one-click JSON export anytime"
+      "Real-time score, rank.",
+
     ],
     previewTitle: "Online Live CBT",
-    previewStats: ["Live Server Sync", "Verified Submit", "Local Backup", "Cloud Sync"]
+    previewStats: [, "Verified Submit", ,]
   },
   timer: {
     badge: "Smart Timer Controls",
